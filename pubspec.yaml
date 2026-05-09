@@ -1,0 +1,51 @@
+name: scanner
+description: "A new Flutter project."
+
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.7.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+  qr_flutter: ^4.1.0
+  url_launcher: ^6.3.1
+  intl: ^0.20.2
+  path_provider: ^2.1.5
+  permission_handler: ^11.4.0
+  screenshot: ^3.0.0
+  share_plus: ^10.1.4
+  pdf: ^3.11.3
+  saver_gallery: ^4.0.1
+  flutter_svg: ^2.0.17
+  open_file: ^3.5.10
+
+dev_dependencies:
+  flutter_launcher_icons: ^0.14.3
+  flutter_lints: ^5.0.0
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/icon/background_qr.png"
+  adaptive_icon_background: "#ffffff"
+  adaptive_icon_foreground: "assets/icon/background_qr.png"
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/Roboto/
+    - assets/icon/
+
+
+  fonts:
+    - family: Fontfun
+      fonts:
+        - asset: assets/Roboto/static/Roboto_SemiCondensed-Regular.ttf
+          weight: 700
